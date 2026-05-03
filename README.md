@@ -1,4 +1,4 @@
-# Raspi_sample_task_CC
-ラズパイ用のサンプルマルチタスクプログラム。
+# Win_task_CC
+visual studio用のサンプルマルチタスクプログラム。
 
-sample multi task program for Raspi
+sample multi task program for VS
